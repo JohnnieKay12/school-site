@@ -197,7 +197,7 @@ function AboutPreviewSection() {
               <div className="absolute -inset-4 bg-gradient-primary rounded-3xl blur-2xl opacity-30" />
               <div className="relative rounded-3xl overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=600&fit=crop"
+                  src="https://images.unsplash.com/photo-1561089489-f13d5e730d72?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                   alt="Students in classroom"
                   className="w-full h-auto object-cover"
                 />
@@ -240,7 +240,7 @@ function AcademicsPreviewSection() {
     {
       title: 'Sports & Athletics',
       description: 'Building teamwork and physical excellence through competitive sports.',
-      image: 'https://images.unsplash.com/photo-1461896836934- voices-of-a-generation?w=600&h=400&fit=crop',
+      image: 'https://plus.unsplash.com/premium_photo-1685055940315-ee5f15a10661?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     },
   ];
 
@@ -319,7 +319,7 @@ function EventsPreviewSection() {
     {
       title: 'Fall Sports Tournament',
       date: 'Nov 02',
-      image: 'https://images.unsplash.com/photo-1461896836934- voices-of-a-generation?w=600&h=400&fit=crop',
+      image: 'https://plus.unsplash.com/premium_photo-1696623776550-b4f208880b6e?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     },
     {
       title: 'Winter Concert',
