@@ -29,7 +29,7 @@ const contactInfo = [
     title: 'Email Us',
     details: ['info@horizonacademy.edu', 'admissions@horizonacademy.edu'],
     action: 'Send Email',
-    href: 'mailto:info@horizonacademy.edu',
+    href: 'jcodesstudio@gmail.com',
   },
   {
     icon: Clock,
@@ -146,7 +146,7 @@ function ContactForm() {
               value={formData.name}
               onChange={handleChange}
               required
-              placeholder="John Doe"
+              placeholder="Full Name"
               className="w-full pl-12 pr-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder:text-muted-foreground focus:outline-none focus:border-indigo-500 transition-colors"
             />
           </div>
@@ -164,7 +164,7 @@ function ContactForm() {
               value={formData.email}
               onChange={handleChange}
               required
-              placeholder="john@example.com"
+              placeholder="Email Address"
               className="w-full pl-12 pr-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder:text-muted-foreground focus:outline-none focus:border-indigo-500 transition-colors"
             />
           </div>

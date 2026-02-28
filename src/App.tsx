@@ -11,6 +11,7 @@ import { Faculty } from './pages/Faculty';
 import { Events } from './pages/Events';
 import { Contact } from './pages/Contact';
 import { Portal } from './pages/Portal';
+import { ScrollToTop } from "./components/layout/ScrollToTop";
 import './App.css';
 
 function App() {
@@ -27,8 +28,9 @@ function App() {
 
   return (
     <Router>
+      <ScrollToTop />
       <LoadingScreen isLoading={isLoading} />
-      <div className={`min-h-screen bg-background transition-opacity duration-500 ${isLoading ? 'opacity-0' : 'opacity-100'}`}>
+      <div className={`min-h-screen bg-background transition-opacity duration-500 overflow-x-hidden ${isLoading ? 'opacity-0' : 'opacity-100'}`}>
         <Navbar />
         <main>
           <Routes>

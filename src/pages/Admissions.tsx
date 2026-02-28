@@ -104,12 +104,12 @@ const tuitionFees = [
 
 // Important Dates
 const importantDates = [
-  { event: 'Application Opens', date: 'September 1, 2024' },
-  { event: 'Open House', date: 'October 15, 2024' },
-  { event: 'Priority Deadline', date: 'January 15, 2025' },
-  { event: 'Regular Deadline', date: 'March 1, 2025' },
-  { event: 'Decision Notifications', date: 'March 31, 2025' },
-  { event: 'Enrollment Deadline', date: 'April 15, 2025' },
+  { event: 'Application Opens', date: 'September 1, 2025' },
+  { event: 'Open House', date: 'October 15, 2025' },
+  { event: 'Priority Deadline', date: 'January 15, 2026' },
+  { event: 'Regular Deadline', date: 'March 1, 2026' },
+  { event: 'Decision Notifications', date: 'March 31, 2026' },
+  { event: 'Enrollment Deadline', date: 'April 15, 2026' },
 ];
 
 // FAQs
